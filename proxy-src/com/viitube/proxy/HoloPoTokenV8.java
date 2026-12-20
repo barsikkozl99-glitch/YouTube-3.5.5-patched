@@ -46,7 +46,7 @@ public final class HoloPoTokenV8 {
     private static final String VR_UA =
             "com.google.android.apps.youtube.vr.oculus/1.65.10 (Linux; U; Android 12L; eureka-user Build/SQ3A.220605.009.A1) gzip";
     private static final String REQUEST_KEY = "O43z0dpjhgX20SCx4KAo";
-    private static final String JNN_API_KEY = "";
+    private static final String JNN_API_KEY = "AIzaSyDyT5W0Jh49F30Pqqtyfdf7pDLFKLJoAnw";
     private static final String WEB_VERSION = "2.20260907.06.00";
 
     private static volatile Context appContext;
