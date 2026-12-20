@@ -60,5 +60,5 @@ Only needed if you want to use the **Upload** button inside YouTube 3.5.5:
 - Huge thanks to **[Basket5125](https://github.com/Basket5125)** for creating **[YoutubeLocalProxy](https://github.com/Basket5125/YoutubeLocalProxy)** (MIT License), which serves as the core local proxy foundation of this project!
 - Огромное спасибо **[Basket5125](https://github.com/Basket5125)** за проект **[YoutubeLocalProxy](https://github.com/Basket5125/YoutubeLocalProxy)** (лицензия MIT), на базе которого построен локальный прокси в этой сборке!
 - Custom HoloStream modules in `proxy-src/` and `client-src/` are released under the **MIT License** (see [LICENSE](LICENSE)).
-- - Co-developed with **Antigravity (Google DeepMind AI Assistant)**.
+- Co-developed with **Antigravity (Google DeepMind AI Assistant)**.
 - YouTube 3.5.5 is © Google LLC; this repository contains only custom open-source Java extensions and documentation, not proprietary Google source code.
